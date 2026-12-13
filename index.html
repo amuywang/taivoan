@@ -226,7 +226,7 @@ h3 .zh{display:block;font:700 20px/1.4 "Noto Sans TC",sans-serif;color:var(--dim
   <p class="zh">Bukin說，這個狀況就好像「有名無實」，只取得了原住民的身份，卻沒有獲得相對應的權利。他呼籲政府應該盡快完成法律的相關配套，讓法規跟上身份。</p></div>
 </main>
 <figure class="vid">
-  <div class="vw"><video src="media/v_Unaunaw.mp4" poster="media/v_Unaunaw.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
+  <div class="vw"><video src="media/v_qianxi.mp4" poster="media/v_qianxi.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
   <figcaption>Dancers in leaf crowns link hands during Unaunaw. Video: Amuy Wang ／ 頭戴草環的族人手牽手跳牽戲。影像：Amuy Wang</figcaption>
 </figure>
 <main class="wrap">
@@ -328,7 +328,7 @@ const cap=id=>{const x=+id;
   return'The Kuba, the Taivoan ancestral house, and its offerings. ／ 大武壠族公廨與供品。'};
 const gItems=[...[4205,4207,4209,4210,4211,4213,4215,4216,4217,4224,4226,4229,4232,4238,4241,4244,4246,4249,4251,4257,4259,4261].map(id=>({t:'i',id,src:`img/IMG_${id}.jpg`,c:cap(id)})),
  {t:'v',src:'media/g_offering.mp4',poster:'media/g_offering.jpg',c:'Elders make offerings at the clay jars as community members stand in rows. ／ 長老在陶甕旁獻祭，族人列隊在後。'},
- {t:'v',src:'media/g_Unaunaw_close.mp4',poster:'media/g_Unaunaw_close.jpg',c:'Dancers in leaf and flower crowns link arms during Unaunaw. ／ 頭戴花草環的族人挽手牽戲。'}];
+ {t:'v',src:'media/g_qianxi_close.mp4',poster:'media/g_qianxi_close.jpg',c:'Dancers in leaf and flower crowns link arms during Unaunaw. ／ 頭戴花草環的族人挽手牽戲。'}];
 const g=$('#grid');g.innerHTML=gItems.map((it,i)=>`<button data-i="${i}" aria-label="Open">${it.t==='v'?`<img loading="lazy" src="${it.poster}" alt=""><span class="pl">▶ Video 影片</span>`:`<img loading="lazy" src="${it.src}" alt="${it.c.split(' ／ ')[0]}">`}</button>`).join('');
 const lb=$('#lb'),li=$('#lbI'),lv=$('#lbV'),lc=$('#lbC');let cur=0,bgmWas=false;
 const close=()=>{lb.classList.remove('on');lv.pause();lv.removeAttribute('src');if(bgmWas){a.play().catch(()=>{});bgmWas=false}};
