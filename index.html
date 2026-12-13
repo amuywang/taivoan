@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taivoan: the ritual and the name</title>
+<meta name="claude:search" content="A bilingual English and Chinese scrolling news feature about the Taivoan, a Pingpu Indigenous people in Taiwan, and their path to official recognition. Readers scroll through Taa ritual photos, side-by-side text, an animated recognition process chart, short ritual video clips and a closing photo gallery, with optional background ritual song.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#f2f0ec;--dim:#a9a5b4;--pur:#8f6cf0;--red:#d8322b;--grey:#2a2a2e;--lil:#cbbcff;--line:#3a3a40}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Source Serif 4",Georgia,serif;overflow-x:clip}
+.zh{font-family:"Noto Sans TC","PingFang TC",sans-serif;font-size:16.5px;line-height:1.9}
+a{color:#c7b6ff}
+sup a{text-decoration:none;font-size:.72em;padding:0 1px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#gate{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.86);display:grid;place-items:center;text-align:center;padding:24px;transition:opacity .6s}
+#gate.off{opacity:0;pointer-events:none}
+#gate h2{font:900 clamp(28px,5vw,46px)/1.1 "Noto Serif TC",serif;margin:0 0 6px}
+#gate p{color:var(--dim);margin:0 0 26px}
+.gbtn{font:500 16px "Noto Sans TC",sans-serif;border:1px solid var(--ink);background:none;color:var(--ink);padding:13px 24px;border-radius:40px;cursor:pointer;margin:6px;min-height:44px}
+.gbtn.main{background:var(--ink);color:#000}
+#snd{position:fixed;top:14px;right:14px;z-index:40;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
+#snd svg{width:22px;height:22px}
+#snd .x{display:none}#snd.mute .x{display:block}#snd.mute .w{display:none}
+</style>
+<div id="gate">
+  <div>
+    <h2>大武壠 Taivoan</h2>
+    <p>This story has sound: a Taa song recorded at Siaolin.<br>本篇有聲音：小林Taa現場錄下的祭歌。</p>
+    <button class="gbtn main" id="gOn">Enter with sound 開啟聲音</button>
+    <button class="gbtn" id="gOff">Enter muted 靜音進入</button>
+  </div>
+</div>
+<button id="snd" class="mute" aria-label="Sound on / off 聲音開關">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="w" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="x" d="M17 9l5 6M22 9l-5 6"/></svg>
+</button>
+<audio id="bgm" src="media/bgm.mp3" loop preload="auto"></audio>
+
+<style>
+#hero{height:520vh;position:relative}
+#hero .stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#track{display:flex;height:100%;will-change:transform}
+#track figure{flex:0 0 100vw;height:100%;margin:0;position:relative}
+#track img{width:100%;height:100%;object-fit:cover;display:block}
+#track figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 24px 22px;background:linear-gradient(transparent,rgba(0,0,0,.8));font:14px/1.5 "Noto Sans TC",sans-serif;color:#ddd}
+.ttl{position:absolute;left:0;right:0;top:0;padding:clamp(70px,14vh,140px) clamp(20px,6vw,80px) 60px;background:linear-gradient(rgba(0,0,0,.75),transparent);pointer-events:none}
+.ttl h1{font:700 clamp(32px,5.4vw,58px)/1.05 "Source Serif 4",serif;margin:0;max-width:16em}
+.ttl .h1zh{font:900 clamp(24px,3.6vw,40px)/1.2 "Noto Serif TC",serif;margin:14px 0 0}
+.dots{position:absolute;right:20px;top:50%;transform:translateY(-50%);display:grid;gap:10px}
+.dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);transition:.3s}
+.dots i.on{background:#fff;transform:scale(1.4)}
+.cue{position:absolute;left:50%;bottom:76px;transform:translateX(-50%);font:13px "Noto Sans TC",sans-serif;color:#ccc;letter-spacing:.05em}
+</style>
+<section id="hero">
+  <div class="stick">
+    <div id="track">
+      <figure><img src="img/IMG_4254.jpg" alt="Taivoan people in purple shirts and leaf crowns walk hand in hand"><figcaption>Taivoan people link hands for the Unaunaw ritual dance, Siaolin, Kaohsiung, Oct. 24, 2026. ／ 族人手牽手跳「牽戲」，高雄甲仙小林，2026年10月24日。</figcaption></figure>
+      <figure><img src="img/IMG_4235.jpg" alt="Taivoan people stand in a long line around clay jars in front of the Kuba"><figcaption>Taivoan people line the square in front of the Kuba, with clay jars at its centre. ／ 族人在公廨前廣場列隊，中央擺著陶甕。</figcaption></figure>
+      <figure><img src="img/IMG_4220.jpg" alt="An elder in a robe performs a rite beside a clay jar"><figcaption>An elder performs a rite beside a clay jar at the centre of the square. ／ 長老在廣場中央的陶甕旁進行祭儀。</figcaption></figure>
+      <figure><img src="img/IMG_4260.jpg" alt="Offerings laid out inside the Kuba"><figcaption>Offerings for Taizu inside the Kuba, the Taivoan ancestral shrine. ／ 公廨內獻給太祖的供品。</figcaption></figure>
+      <figure><img src="img/IMG_4212.jpg" alt="The Malubiw bamboo pole with offerings set out at its base"><figcaption>Offerings laid out at the foot of the Malubiw, the bamboo pole believed to be Taizu's ladder down to earth. ／ 「向竹」下擺放的供品，族人相信向竹是太祖下凡的階梯。</figcaption></figure>
+    </div>
+    <div class="ttl">
+      <h1>Taiwan's Taivoan people near legal Indigenous status as their rituals endure</h1>
+      <p class="h1zh">祭典從未中斷，身分仍在等待：大武壠族邁向法定原住民的最後一段路</p>
+    </div>
+    <div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+    <div class="cue">Scroll 向下滑動 ↓</div>
+  </div>
+</section>
+
+<style>
+.vid{margin:56px auto;max-width:1180px;padding:0 clamp(18px,4vw,40px)}
+.vid video{width:100%;display:block;background:#111;border-radius:4px;max-height:78vh;object-fit:contain}
+.vid.tall .vw{max-width:440px;margin:0 auto}
+.vid figcaption{font:14px/1.6 "Noto Sans TC",sans-serif;color:var(--dim);margin-top:10px;max-width:760px}
+.vw{position:relative;cursor:pointer}
+.sb{position:absolute;right:12px;bottom:12px;font:500 13px "Noto Sans TC",sans-serif;background:rgba(0,0,0,.6);color:#fff;padding:6px 12px;border-radius:20px;pointer-events:none;transition:opacity .3s}
+.vw.on .sb{opacity:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin:0 0 26px}
+.row p{margin:0}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:32px}.row .zh{color:#d6d3de}}
+#head{padding:80px 0 40px;border-bottom:1px solid var(--line);margin-bottom:46px}
+#head ul{margin:0;padding-left:1.1em}
+#head li{margin:0 0 10px}
+#head li::marker{color:var(--pur)}
+.by{font:14px/1.6 "Noto Sans TC",sans-serif;color:var(--dim);margin-top:30px}
+h3{font:700 24px/1.25 "Source Serif 4",serif;margin:0}
+h3 .zh{display:block;font:700 20px/1.4 "Noto Sans TC",sans-serif;color:var(--dim);margin-top:4px}
+.sec{margin:58px 0 24px;padding-top:18px;border-top:2px solid var(--pur);max-width:560px}
+.dl{font-weight:700}
+.q{border:1px dashed #6b6b75;border-radius:6px;padding:14px 16px;color:#bdb9c8;font-family:"Noto Sans TC",sans-serif;font-size:15px}
+.q b{color:var(--red);font-weight:700}
+.kick p{font-size:clamp(19px,2vw,23px);line-height:1.6;font-style:italic}.kick .zh{font-style:normal}
+.tbd{background:rgba(216,50,43,.18);padding:0 4px;border-radius:3px}
+</style>
+<main class="wrap">
+  <header id="head">
+    <div class="row">
+      <ul>
+        <li>Taiwan's Council of Indigenous Peoples published draft membership criteria for the Taivoan in October; community members estimate registration could open as early as mid-2027, following the Siraya's recognition in July</li>
+        <li>The proposed boundaries have raised concerns: the first version left out the Chishang and Guanshan area of Taitung, where some Taivoan could be wrongly registered as Siraya</li>
+        <li>Even with recognition, Pingpu Indigenous people will not immediately receive existing Indigenous rights; one cultural worker calls it status "in name only" and urges faster legislation</li>
+      </ul>
+      <ul class="zh">
+        <li>原民會於2026年10月公告大武壠族民族成員身分認定要件草案，族人依西拉雅族的經驗推估，最快2027年年中可開放身分登記。</li>
+        <li>草案的民族範圍引發疑慮：最初版本未納入臺東池上、關山一帶，當地族人可能被誤登記為西拉雅族。</li>
+        <li>即使取得身分，平埔原住民仍無法立即享有現行原住民權益，族人形容「有名無實」，呼籲政府加速完成修法。</li>
+      </ul>
+    </div>
+    <p class="by">By Amuy Wang ／ 撰文：Amuy Wang · December 13, 2026 ／ 2026年12月13日</p>
+  </header>
+  <div class="row"><p><span class="dl">KAOHSIUNG, Taiwan, Dec 13 –</span> After dark on Oct. 24, dozens of Taivoan people in purple traditional dress and leaf crowns joined hands in front of the Kuba, the communal ancestral house in Siaolin, in Kaohsiung's Jiashian district. To unbroken chanting and steady footsteps, they circled the square slowly. At its centre stood clay jars of glutinous rice wine brewed for this year's ritual, set out to welcome Taizu, the ancestral deity who descends by way of a tall bamboo pole, the Malubiw, standing nearby. On the 15th day of the ninth lunar month, the Taivoan hold the Taa, their night ritual, to thank their ancestral spirits for a year of care and to honour them in song.<sup><a href="#fn1">1</a></sup></p>
+  <p class="zh"><span class="dl">臺灣高雄，12月13日 —</span> 10月24日入夜，高雄甲仙小林公廨前，數十位身穿紫色族服、頭戴草環的大武壠族人手牽著手，伴隨著不間斷的吟唱聲和整齊的腳步，緩步環繞公廨前的廣場。中央擺著陶甕，裡面裝的是今年祭典釀的糯米酒「大滿酒」，迎接由一旁高聳「向竹」下凡而來的太祖。農曆九月十五日，大武壠族人藉由Taa（夜祭）感謝祖靈一年來的照顧，也藉由歌謠表達敬意。<sup><a href="#fn1">1</a></sup></p></div>
+  <div class="row"><p>The Siaolin Taa has been held every year since it was revived in 1966. Yet despite having their own rituals, their own language and their own identity, the Taivoan still cannot obtain Indigenous status under Taiwanese law. They are one of several Pingpu, or lowland, Indigenous peoples the state has not formally recognised.</p>
+  <p class="zh">小林Taa自1966年復辦以來，年年舉行，然而即便擁有自己的祭典、自己的語言和自己的認同，族人至今仍無法在法律上取得原住民身份。大武壠族（Taivoan）是臺灣尚未獲國家認定的平埔原住民族群之一。</p></div>
+  <div class="row"><p>That may soon change. After the Siraya, another Pingpu people, won recognition in July 2026, the Taivoan path to restoring their name appears to be opening. In October, Taiwan's Council of Indigenous Peoples (CIP) published draft criteria for Taivoan membership – the most concrete progress since the community applied for recognition in 2024.<sup><a href="#fn2">2</a>,<a href="#fn3">3</a></sup> Arisau, a young Taivoan who runs the Facebook page <a href="https://www.facebook.com/Taivoan1628">大武壠族（大滿族）．Taivoan</a>, said that based on the Siraya timeline, registration could open as early as mid-2027. But disputes over the group's boundaries, and rights that remain incomplete after recognition, mean the road is still full of uncertainty.</p>
+  <p class="zh">不過隨著今（2026）年7月西拉雅族復名成功，大武壠族的復名之路也可望迎來曙光。原住民族委員會（原民會）在今年10月公告大武壠族民族成員身分認定要件草案，是族人自2024年遞交認定申請以來最具體的進展。<sup><a href="#fn2">2</a>,<a href="#fn3">3</a></sup>經營Facebook粉絲專頁<a href="https://www.facebook.com/Taivoan1628">大武壠族（大滿族）．Taivoan</a>的年輕族人Arisau表示，根據先前西拉雅族的時程推估，大武壠最快明年年中就能開放身分登記。不過民族範圍的劃設爭議，以及取得身分後權益仍不完整等問題，讓這條復名之路仍充滿變數。</p></div>
+</main>
+<figure class="vid">
+  <div class="vw"><video src="media/v_elder.mp4" poster="media/v_elder.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
+  <figcaption>An elder leads a rite at the Siaolin Taa, Oct. 24, 2026. Video: Amuy Wang ／ 小林Taa中由長老主持祭儀，2026年10月24日。影像：Amuy Wang</figcaption>
+</figure>
+<main class="wrap">
+  <h3 class="sec">A broken identity<span class="zh">百年身分的斷裂</span></h3>
+  <div class="row"><p>The Pingpu mostly lived on Taiwan's western plains and foothills. They are Austronesian peoples who, after long contact and intermarriage with Han Chinese settlers, were labelled "cooked barbarians" (shufan) under both Qing and Japanese rule. After World War Two, the Kuomintang government recognised only "mountain" and "plains" Indigenous peoples – the groups earlier known as "Kaoshan" (high-mountain) peoples – leaving most Pingpu outside Indigenous status.<sup><a href="#fn4">4</a></sup></p>
+  <p class="zh">平埔族群早年多居住在臺灣西部平原與丘陵，同屬南島語系民族，長期與漢人移民通婚、互動，在清代與日治時期被稱為「熟番」。而戰後，國民政府只認定「山地原住民」與「平地原住民」，也就是先前所稱的「高山族」，導致多數平埔族人因而被排除在原住民身分之外。<sup><a href="#fn4">4</a></sup></p></div>
+  <div class="row"><p>In 2022, after more than a decade of litigation by Siraya plaintiffs, Taiwan's Constitutional Court ruled that constitutional protections for Indigenous peoples must cover all Austronesian peoples in Taiwan whose culture survives, and gave the government three years to legislate.<sup><a href="#fn4">4</a></sup> Lawmakers passed the Pingpu Indigenous Peoples Identity Act on Oct. 17, 2025, and the president promulgated it on Oct. 23.<sup><a href="#fn5">5</a>,<a href="#fn6">6</a></sup></p>
+  <p class="zh">2022年，西拉雅族人歷經十多年行政訴訟後，憲法法庭作出111年憲判字第17號判決，認定憲法對原住民族的保障應包含所有既存於台灣、文化特徵仍存續的南島語系民族，並要求政府在3年內完成立法。<sup><a href="#fn4">4</a></sup> 立法院於是在2025年10月17日三讀通過《平埔原住民族群身分法》，同月23日由總統公布施行。<sup><a href="#fn5">5</a>,<a href="#fn6">6</a></sup></p></div>
+  <div class="row"><p>Under the law, a Pingpu group must first apply to the CIP for recognition, showing that its language, customs and other cultural traits survive, that its members maintain a shared identity, and that objective historical records support its claim. After the CIP publishes draft membership criteria for public comment, a review committee assesses the case and the Executive Yuan, Taiwan's cabinet, gives final approval. Only then can members register at household registration offices.<sup><a href="#fn7">7</a></sup></p>
+  <p class="zh">依照該法，平埔族群須先由族人團體向原民會申請民族認定，證明語言、習俗等文化特徵至今仍然存續、成員仍維持族群認同，並有客觀歷史紀錄。原民會公告身分認定要件草案徵詢意見後，交由審議會審議，再報請行政院核定，族人才能到戶政事務所登記。<sup><a href="#fn7">7</a></sup></p></div>
+</main>
+<style>
+#proc{background:var(--grey);height:340vh;position:relative;margin:50px 0}
+#proc .stick{position:sticky;top:0;min-height:100vh;min-height:100svh;display:grid;align-content:center;padding:40px clamp(18px,4vw,40px)}
+#proc h4{font:700 22px/1.3 "Source Serif 4",serif;margin:0 auto 6px;max-width:1100px;width:100%}
+#proc h4 span{display:block;font:500 17px "Noto Sans TC",sans-serif;color:#c9c6d2}
+.steps{list-style:none;margin:34px auto 0;padding:0;max-width:1100px;width:100%;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
+.steps::before,.bar{content:"";position:absolute;top:21px;left:8.33%;height:4px;background:#55555c;border-radius:2px}
+.steps::before{right:8.33%}
+.bar,.bar2{width:0;transition:width .15s linear}.bar{background:var(--pur);z-index:1}.bar2{content:"";position:absolute;top:21px;height:4px;border-radius:2px;background:var(--lil);z-index:1;left:41.67%}
+.steps li{position:relative;z-index:2;text-align:center;padding:0 6px}
+.dot{width:46px;height:46px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:#45454c;color:#bbb;font:700 16px "Noto Sans TC",sans-serif;border:3px solid var(--grey);transition:background .3s,color .3s,box-shadow .3s}
+.steps li.on .dot{background:var(--pur);color:#fff}.steps li.fut .dot{background:var(--lil);color:#2a2240}
+.goal{display:block;margin-top:8px;font:700 clamp(18px,2.4vw,26px)/1.2 "Noto Sans TC",sans-serif;color:var(--lil);opacity:0;transform:translateY(6px);transition:.5s}.goal small{font-size:13px;color:#c9c6d2;font-weight:500}
+.steps li.done6 .goal{opacity:1;transform:none}
+.key{display:flex;gap:18px;flex-wrap:wrap;margin:18px auto 0;max-width:1100px;width:100%;font:13px "Noto Sans TC",sans-serif;color:#c9c6d2}.key i{display:inline-block;width:22px;height:4px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.steps li.now .dot{box-shadow:0 0 0 6px rgba(143,108,240,.35)}
+.steps b{display:block;font:600 15px/1.35 "Source Serif 4",serif}
+.steps .zh{display:block;font-size:14px;line-height:1.5;color:#d4d1dc}
+.steps small{display:block;font:13px "Noto Sans TC",sans-serif;color:#a9a5b4;margin-top:6px}
+.here{display:inline-block;margin-top:8px;font:700 13px "Noto Sans TC",sans-serif;color:#fff;background:var(--red);padding:3px 9px;border-radius:20px;opacity:0;transition:opacity .4s}
+.steps li.now .here{opacity:1}
+@media(max-width:760px){
+ .steps{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:22px}
+ .steps::before,.bar{left:21px;top:20px;width:4px;height:auto;bottom:20px}
+ .steps::before{right:auto}
+ .bar,.bar2{height:0;bottom:auto;transition:height .15s linear;left:21px;width:4px}
+ .steps li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;text-align:left;align-items:center}
+ .dot{margin:0}
+}
+</style>
+<section id="proc">
+  <div class="stick">
+    <h4>The road to recognition: where the Taivoan stand<span>大武壠族復名流程：目前走到哪裡</span></h4>
+    <ol class="steps">
+      <div class="bar"></div><div class="bar2"></div>
+      <li><div class="dot">1</div><div><b>Application filed</b><span class="zh">遞交民族認定申請</span><small>Aug 2024 ／ 2024年8月</small></div></li>
+      <li><div class="dot">2</div><div><b>Membership criteria submitted</b><span class="zh">提出身分認定要件</span></div></li>
+      <li><div class="dot">3</div><div><b>CIP publishes draft</b><span class="zh">原民會公告草案</span><small>Comments to Nov 18, 2026 ／ 徵詢至2026年11月18日</small><span class="here">We are here 目前進度</span></div></li>
+      <li><div class="dot">4</div><div><b>Review committee</b><span class="zh">審議會審議</span></div></li>
+      <li><div class="dot">5</div><div><b>Cabinet approval</b><span class="zh">行政院核定</span></div></li>
+      <li><div class="dot">6</div><div><b>Registration opens</b><span class="zh">開放登記</span><span class="goal">2027年年中<br><small>mid-2027 (estimated) ／ 族人推估最快</small></span></div></li>
+    </ol>
+    <div class="key"><span><i style="background:var(--pur)"></i>Completed 已完成</span><span><i style="background:var(--lil)"></i>Still ahead 尚待完成</span></div>
+  </div>
+</section>
+<main class="wrap">
+  <div class="row"><p>The Siraya were the first people to complete this process. The cabinet approved them as Taiwan's 17th official Indigenous people on July 30, 2026.<sup><a href="#fn8">8</a>,<a href="#fn9">9</a></sup> Their draft criteria were published in February and approved about six months later<sup><a href="#fn10">10</a></sup> – which is why Arisau says the Taivoan could register by mid-2027 at the earliest.</p>
+  <p class="zh">西拉雅族是第一個走完這套程序的族群。行政院於2026年7月30日核定西拉雅族為台灣第17個法定原住民族。<sup><a href="#fn8">8</a>,<a href="#fn9">9</a></sup> 西拉雅族的認定要件草案在今年2月公告，約半年後即獲核定，<sup><a href="#fn10">10</a></sup> 這也是為什麼Arisau說大武壠族最快「明年年中」可以登記。</p></div>
+  <h3 class="sec">Starting from Siaolin<span class="zh">從小林出發</span></h3>
+  <div class="row"><p>The Taivoan homeland lies around today's Yujing basin in Tainan; Qing-era records called them the "Four Villages" people. Over time they moved to Jiashian, Shanlin and Liouguei in Kaohsiung and as far as Hualien on the east coast. Researchers estimate that nearly 20,000 Taivoan descendants live in Kaohsiung alone.<sup><a href="#fn11">11</a></sup></p>
+  <p class="zh">大武壠族的原鄉在今日臺南玉井盆地一帶，清代文獻稱為「四社熟番」，後來陸續遷往高雄甲仙、杉林、六龜，以及花蓮等地。學者估計，光是高雄就有近2萬名大武壠族後裔。<sup><a href="#fn11">11</a></sup></p></div>
+  <div class="row"><p>In August 2024, 17 Taivoan groups from Kaohsiung, Tainan and Hualien gathered at Sunshine Siaolin – a community in Shanlin district built for survivors after Typhoon Morakot buried Siaolin village in 2009 – and submitted more than 400 recognition applications to the CIP.<sup><a href="#fn3">3</a>,<a href="#fn12">12</a></sup> The draft now published, submitted on the community's behalf by the Sunshine Siaolin Community Development Association, proposes Japanese-era household records, traditional names, family lineage and historical documents as evidence of membership.<sup><a href="#fn2">2</a>,<a href="#fn13">13</a></sup></p>
+  <p class="zh">2024年8月，來自高雄、台南、花蓮的17個大武壠在地組織在莫拉克風災後為倖存族人興建的日光小林永久屋社區集結，向原民會遞交超過400份的民族認定申請書。<sup><a href="#fn3">3</a>,<a href="#fn12">12</a></sup> 由日光小林社區發展協會代表提出的公告草案，主張以日治時期戶籍、傳統名字、家族世系及歷史文書等資料作為認定依據。<sup><a href="#fn2">2</a>,<a href="#fn13">13</a></sup></p></div>
+  <div class="row"><p>Bukin, a cultural worker who returned home to help revive Taivoan culture after the typhoon, said the recognition process is both tedious and very long. Communities must follow the government's complex procedures and rules while also bringing together the views of different villages, he said, so that members do not run into restrictions on their status at the final step.</p>
+  <p class="zh">因為風災返鄉進行文化復振的文化工作者Bukin表示，復名的過程不僅繁瑣還非常漫長，一方面是為了符合政府複雜的流程和規定，另一方面也要統整不同部落的意見，才不會在最後讓族人取得身份上又遇到限制。</p></div>
+  <div class="row"><p>He added that members of different Pingpu peoples look out for one another, share information and ask each other for advice when problems arise. "Though we are different peoples, we are all walking the same road."</p>
+  <p class="zh">他也提到，不同族群的族人們也都會互相關心、分享資訊，遇到問題也會詢問其他族群的經驗。「雖然不同族，但我們都走在同一條路上。」</p></div>
+</main>
+<figure class="vid">
+  <div class="vw"><video src="media/v_kuba.mp4" poster="media/v_kuba.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
+  <figcaption>Taivoan people and visitors gather on the square in front of the Kuba during the Taa. Video: Amuy Wang ／ Taa期間，族人與民眾聚集在公廨前廣場。影像：Amuy Wang</figcaption>
+</figure>
+<main class="wrap">
+  <h3 class="sec">A ritual under strain<span class="zh">祭典背後的危機</span></h3>
+  <div class="row"><p>Cultural survival is central to recognition, and even though the Taa was revived decades ago, the pressure to pass it on persists. Ms. Pan, a Taivoan who took part in this year's Taa, said only one elder at Sunshine Siaolin is still able to lead the rituals, and few people speak the Taivoan language fluently.</p>
+  <p class="zh">文化存續是民族認定的核心條件，但對大武壠族人而言，即便Taa已經復辦多年，傳承的壓力始終存在。當天參與Taa的族人潘小姐便分享，目前在日光小林，能主持祭典的長老僅剩一位，能流利說族語的人也不多。</p></div>
+  <div class="row"><p>Still, as more young people reclaim a Taivoan identity, the community keeps preserving its language and culture – publishing a Taivoan language textbook, <i>Pura ki Rara ki Taivoan ki Sió-nâ</i> (Siaolin Taivoan Language Textbook, Vol. 1), replanting traditional plants and promoting traditional embroidery. More young people are also helping prepare the annual Taa, which the community organises itself. Kaohsiung's city government listed the Siaolin Taivoan Taa as an important intangible cultural heritage in 2012 to help safeguard it.<sup><a href="#fn1">1</a></sup></p>
+  <p class="zh">即使如此，隨著越來多年輕人重拾對大武壠的身份認同，加上族人持續以各種方式保存語言和文化，包括出版族語教材《Pura ki Rara ki Taivoan ki Sió-nâ｜小林部落大武壠語教材（一）》、重新栽種傳統民族植物、推廣傳統刺繡工藝等。此外，每年由族人自行籌辦的Taa也有越來越多年輕族人加入事前準備。而高雄市政府早在2012年將「小林大武壠夜祭」登錄為重要無形文化資產，確保文化的保存與傳承。<sup><a href="#fn1">1</a></sup></p></div>
+</main>
+<figure class="vid">
+  <div class="vw"><video src="media/v_procession.mp4" poster="media/v_procession.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
+  <figcaption>Barefoot dancers move in a long line during Unaunaw, the linked-hands ritual dance. Video: Amuy Wang ／ 族人赤腳排成長列跳牽戲。影像：Amuy Wang</figcaption>
+</figure>
+<main class="wrap">
+  <h3 class="sec">Borders and benefits<span class="zh">劃界與權益的困境</span></h3>
+  <div class="row"><p>The draft has also brought problems to the surface. The Taivoan's historical range spans Tainan, Kaohsiung, Chiayi and Hualien,<sup><a href="#fn13">13</a></sup> overlapping with the territories of other Pingpu peoples. Arisau said that if the boundaries are drawn poorly, some Taivoan could end up classified under another people. The version first submitted took a conservative approach and left out the Chishang and Guanshan area of Taitung, he said. Because the Siraya's recognised range was broader, many Taivoan in Chishang could be mistakenly registered as Siraya.</p>
+  <p class="zh">草案公告後，許多問題也隨之浮現。由於大武壠族的歷史分布橫跨臺南、高雄、嘉義與花蓮，<sup><a href="#fn13">13</a></sup> 與其他平埔族群的生活範圍交疊。Arisau便指出，民族範圍若劃設不當，部分族人可能被歸入其他族群。他說明，大武壠一開始送出的版本在範圍上是走保守路線，所以沒有把臺東池上跟關山這一帶也劃進去。加上當初西拉雅認定範圍較廣，許多在池上的大武壠族可能會被誤登記成西拉雅族。</p></div>
+  <div class="row"><p>The concern has precedent. In 2016, when Kaohsiung allowed Pingpu residents to add a "shu" notation to their household records, Taivoan in Siaolin and Alikuan petitioned the city after the notation was treated as meaning Siraya, stressing that the two peoples differ in language, dress and ritual.<sup><a href="#fn14">14</a></sup></p>
+  <p class="zh">像是2016年，高雄市政府開放平埔族人在戶籍註記「熟」時，甲仙小林、阿里關等地的大武壠族人就曾因被一律視為西拉雅族而發起連署，強調兩族的語言、服飾與祭祀並不相同。<sup><a href="#fn14">14</a></sup></p></div>
+  <div class="row"><p>Arisau said he would pass community members' feedback to the Taivoan cross-village alliance and try to get the recognition right, so that every Taivoan can "come home".</p>
+  <p class="zh">對此，Arisau表示，在收到族人的意見之後，會向大武壠跨部落聯盟反映，盡量把民族認定這件事做好，讓每位族人都可以順利「回家」。</p></div>
+  <div class="row"><p>Under the identity act, Pingpu people who register will not immediately fall under existing laws on Indigenous peoples; instead, the government has three years to pass or amend separate legislation.<sup><a href="#fn7">7</a>,<a href="#fn15">15</a></sup> The CIP has identified 118 regulations that need revising.<sup><a href="#fn16">16</a></sup> Until then, Pingpu people cannot claim benefits held by the 16 long-recognised groups, such as days off for traditional festivals.<sup><a href="#fn17">17</a></sup> The CIP says, however, that Pingpu people are immediately covered by the Indigenous Languages Development Act and the Cultural Heritage Preservation Act, giving legal backing to language revival and ritual practice.<sup><a href="#fn8">8</a></sup></p>
+  <p class="zh">依照《平埔原住民族群身分法》，平埔原住民取得身分後，並不會立即適用現行法律中有關原住民族的規定，而是由政府在3年內另行制定或修正法律。<sup><a href="#fn7">7</a>,<a href="#fn15">15</a></sup> 原民會已盤點出118項需要調整的法規命令，<sup><a href="#fn16">16</a></sup> 在完成修法之前，平埔原住民無法比照法定16族享有歲時祭儀放假等權利。<sup><a href="#fn17">17</a></sup> 不過，原民會表示，平埔原住民可以立即適用《原住民族語言發展法》與《文化資產保存法》等規定，語言復振與祭儀傳承都能獲得法律支持。<sup><a href="#fn8">8</a></sup></p></div>
+  <div class="row"><p>Bukin likened the situation to recognition "in name only": people gain Indigenous status without the rights that should come with it. He urged the government to complete the supporting legislation quickly so the law can catch up with identity.</p>
+  <p class="zh">Bukin說，這個狀況就好像「有名無實」，只取得了原住民的身份，卻沒有獲得相對應的權利。他呼籲政府應該盡快完成法律的相關配套，讓法規跟上身份。</p></div>
+</main>
+<figure class="vid">
+  <div class="vw"><video src="media/v_Unaunaw.mp4" poster="media/v_Unaunaw.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
+  <figcaption>Dancers in leaf crowns link hands during Unaunaw. Video: Amuy Wang ／ 頭戴草環的族人手牽手跳牽戲。影像：Amuy Wang</figcaption>
+</figure>
+<main class="wrap">
+  <div class="row kick"><p>"For us, this is not as simple as a note in the household register. It means the identity we have always held is finally, concretely recognised," <span class="tbd">[speaker to confirm]</span> said.</p>
+  <p class="zh">「對我們來說這不只是一個戶口名簿上的註記那麼簡單，而是一直以來的認同真正有了具體的認定。」</p></div>
+</main>
+<style>
+#gal{padding:70px 0 40px}
+#gal h3{margin-bottom:22px}
+.grid{columns:3 260px;column-gap:10px}
+.grid button{display:block;width:100%;margin:0 0 10px;padding:0;border:0;background:none;cursor:zoom-in;break-inside:avoid}
+.grid img{width:100%;display:block;border-radius:3px}.grid button{position:relative}.pl{position:absolute;left:10px;bottom:10px;font:500 13px "Noto Sans TC",sans-serif;background:rgba(0,0,0,.65);color:#fff;padding:5px 10px;border-radius:20px}
+#lb{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.94);display:none;place-items:center;padding:20px}
+#lb.on{display:grid}
+#lb img{max-width:100%;max-height:82vh;display:block;margin:0 auto}
+#lb p{font:14px/1.6 "Noto Sans TC",sans-serif;color:#ccc;text-align:center;margin:12px auto 0;max-width:760px}
+.lbb{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid #777;background:rgba(0,0,0,.5);color:#fff;font-size:22px;cursor:pointer}
+#lbP{left:12px}#lbN{right:12px}#lbX{top:14px;right:14px;transform:none}
+</style>
+<section id="gal" class="wrap">
+  <h3 class="sec">Gallery<span class="zh">圖輯</span></h3>
+  <div class="grid" id="grid"></div>
+</section>
+<div id="lb" role="dialog" aria-label="Photo viewer"><button class="lbb" id="lbX" aria-label="Close">×</button><button class="lbb" id="lbP" aria-label="Previous">‹</button><div><img id="lbI" alt=""><video id="lbV" controls playsinline loop style="display:none;max-width:100%;max-height:82vh;margin:0 auto"></video><p id="lbC"></p></div><button class="lbb" id="lbN" aria-label="Next">›</button></div>
+
+<style>
+#src{border-top:1px solid var(--line);padding:40px 0 80px;font:14px/1.7 "Noto Sans TC",sans-serif;color:var(--dim)}
+#src ol{padding-left:1.6em;margin:14px 0 0}
+#src li{margin:0 0 6px;overflow-wrap:anywhere}
+#src li:target{color:#fff}
+</style>
+<footer id="src" class="wrap">
+  <h3>Sources<span class="zh">資料來源</span></h3>
+  <ol>
+    <li id="fn1">Kaohsiung Bureau of Cultural Affairs press release, cited by Central News Agency 高雄市文化局新聞稿（中央社轉引）, 〈小林大武壠族夜祭24日登場 傳統祭儀展現文化底蘊〉, Oct. 15, 2026. <a href="https://www.cna.com.tw/news/acul/202610150146.aspx">cna.com.tw</a></li>
+    <li id="fn2">Council of Indigenous Peoples press release 原民會新聞稿, 〈「大武壠所屬成員身分要件」草案徵詢公告〉, Oct. 20, 2026. <a href="https://www.cip.gov.tw/zh-tw/news/data-list/35AE118732EB6BAF/index.html">cip.gov.tw</a></li>
+    <li id="fn3">TITV News 原視新聞, 〈大武壠族組織集結 遞交民族認定申請書〉, Aug. 2024. <a href="https://news.ipcf.org.tw/136056">news.ipcf.org.tw</a></li>
+    <li id="fn4">Constitutional Court 憲法法庭, Judgment 111-Hsien-Pan-17 111年憲判字第17號判決, Oct. 28, 2022. <a href="https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310021">cons.judicial.gov.tw</a></li>
+    <li id="fn5">Council of Indigenous Peoples press release 原民會新聞稿, 〈立法院三讀通過《平埔原住民族群身分法》〉, Oct. 17, 2025. <a href="https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/BBCA8031385D9C9BA7E151774350276E-info.html">cip.gov.tw</a></li>
+    <li id="fn6">Council of Indigenous Peoples press release 原民會新聞稿, 〈總統公布《平埔原住民族群身分法》〉, Oct. 28, 2025. <a href="https://www.cip.gov.tw/zh-tw/news/data-list/35AE118732EB6BAF/001E53E41E5F312C88B4E099C3F98744-info.html">cip.gov.tw</a></li>
+    <li id="fn7">Laws &amp; Regulations Database 全國法規資料庫, 《平埔原住民族群身分法》, Arts. 5, 9, 11, 23. <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0130053">law.moj.gov.tw</a></li>
+    <li id="fn8">Council of Indigenous Peoples press release 原民會新聞稿, 〈行政院正式核定西拉雅族為原住民族〉, July 30, 2026. <a href="https://www.cip.gov.tw/zh-tw/news/data-list/35AE118732EB6BAF/C782A9E0C4FE437EB952F7A111CC4239-info.html">cip.gov.tw</a></li>
+    <li id="fn9">Council of Indigenous Peoples announcement 原民會公告 No. 11500408304, Executive Yuan Gazette 行政院公報 Vol. 32 No. 148, Aug. 12, 2026. <a href="https://coia.kcg.gov.tw/admin/ct/Services/20260901307550.pdf">pdf</a></li>
+    <li id="fn10">Council of Indigenous Peoples press release 原民會新聞稿, 〈「西拉雅、道卡斯所屬成員身分要件」草案徵詢公告〉, Feb. 5, 2026. <a href="https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/AE307512B18ED4F86F51CB2375B3D43B-info.html">cip.gov.tw</a></li>
+    <li id="fn11">Liberty Times 自由時報, 〈高市大武壠熟番近2萬人官方未承認〉. <a href="https://news.ltn.com.tw/news/life/breakingnews/4417801">ltn.com.tw</a></li>
+    <li id="fn12">Smile Taiwan 微笑台灣, 〈「種」出新小林村 只要文化還在，部落就永遠不會消失〉. <a href="https://smiletaiwan.cw.com.tw/article/2665">smiletaiwan.cw.com.tw</a></li>
+    <li id="fn13">Liberty Times 自由時報, 〈平埔原民身分認定新進展 巴宰、大武壠族群草案徵詢意見至11/18〉, Oct. 31, 2026. <a href="https://news.ltn.com.tw/news/life/breakingnews/5624508">ltn.com.tw</a></li>
+    <li id="fn14">China Times 中國時報, 〈熟男女皆西拉雅 大武壠要正名〉, Oct. 4, 2016. <a href="https://chinatimes.com/realtimenews/20161004000516-260503">chinatimes.com</a></li>
+    <li id="fn15">Council of Indigenous Peoples press release 原民會新聞稿, 〈回應平埔原住民族群權益訴求 原民會：依憲法判決及法律規定另建構平埔原住民族群權益法制〉, Dec. 13, 2026. <a href="https://www.cip.gov.tw/zh-tw/news/data-list/35AE118732EB6BAF/F6D85078DA0C54D4725C4C571E9FFD7B-info.html">cip.gov.tw</a></li>
+    <li id="fn16">Radio Taiwan International 中央廣播電臺, 〈西拉雅族正名 8月中可登記身分 118項權益法規待修〉 (CIP deputy minister at the Legislative Yuan), July 30, 2026. <a href="https://rti.org.tw/news?pid=223310&amp;uid=3">rti.org.tw</a></li>
+    <li id="fn17">Council of Indigenous Peoples 原民會, FAQ on Indigenous festival holidays 原住民族歲時祭儀放假日常見問題集, under Arts. 5–6 of the Act on Commemorative Days and Holidays 紀念日及節日實施條例 (legal Indigenous status required 限具法定原住民身分者). <a href="https://www.longjing.taichung.gov.tw/media/1380078/原住民族歲時祭儀放假日常見問題集.pdf">pdf</a></li>
+  </ol>
+  <p style="margin-top:26px">All photos and video: Amuy Wang, Siaolin Kuba, Jiashian, Kaohsiung, Oct. 24, 2026. Background audio: Taa singing recorded on site. ／ 照片、影片與背景音樂：Amuy Wang 攝錄於高雄甲仙小林公廨，2026年10月24日。</p>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+/* sound */
+const a=$('#bgm'),sb=$('#snd');a.volume=.55;
+const setSnd=on=>{if(on){a.play().then(()=>sb.classList.remove('mute')).catch(()=>sb.classList.add('mute'))}else{a.pause();sb.classList.add('mute')}};
+$('#gOn').onclick=()=>{setSnd(true);$('#gate').classList.add('off')};
+$('#gOff').onclick=()=>{$('#gate').classList.add('off')};
+sb.onclick=()=>setSnd(a.paused);
+
+/* hero horizontal */
+const hero=$('#hero'),tr=$('#track'),dots=[...document.querySelectorAll('.dots i')],n=dots.length,cue=$('.cue'),ttl=$('.ttl');
+/* process */
+const proc=$('#proc'),items=[...document.querySelectorAll('.steps li')],bar=$('.bar'),bar2=$('.bar2'),CUR=3;
+const mob=matchMedia('(max-width:760px)');
+function onScroll(){
+  const vh=innerHeight;
+  let r=hero.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-vh)));
+  const f=p*(n-1);tr.style.transform=`translateX(${-f*100}vw)`;
+  const k=Math.round(f);dots.forEach((d,i)=>d.classList.toggle('on',i===k));cue.style.opacity=p>.02?0:1;ttl.style.opacity=Math.max(0,1-f*1.6);
+  r=proc.getBoundingClientRect();let q=Math.min(1,Math.max(0,(-r.top+vh*.15)/(r.height-vh)));
+  const N=items.length,reach=Math.min(N,1+q*(N-1)*1.12);
+  items.forEach((li,i)=>{const s=i+1;li.classList.toggle('on',s<=CUR&&reach>=s);li.classList.toggle('fut',s>CUR&&reach>=s);li.classList.toggle('now',reach>=CUR&&s===CUR);li.classList.toggle('done6',s===N&&reach>=N-.02)});
+  const d1=(Math.min(reach,CUR)-1)/(N-1),d2=Math.max(0,reach-CUR)/(N-1);
+  if(mob.matches){const t=items[0].offsetTop+20,b=items[N-1].offsetTop+20,L=b-t;bar.style.width=bar2.style.width='';bar.style.top='20px';bar.style.height=(d1*L)+'px';bar2.style.top=(20+(CUR-1)/(N-1)*L)+'px';bar2.style.height=(d2*L)+'px'}
+  else{bar.style.height=bar2.style.height='';bar.style.top=bar2.style.top='';bar.style.width=(d1*83.34)+'%';bar2.style.width=(d2*83.34)+'%'}
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+
+/* videos: autoplay muted in view; tap for sound */
+let resume=false;
+const mute=w=>{const v=w.querySelector('video');if(!v.muted){v.muted=true;w.classList.remove('on');if(resume){a.play().catch(()=>{});resume=false}}};
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause();mute(v.parentNode)}}),{threshold:.5});
+document.querySelectorAll('.vid video').forEach(v=>vio.observe(v));
+document.querySelectorAll('.vw').forEach(w=>w.addEventListener('click',()=>{const v=w.querySelector('video');
+  if(v.muted){document.querySelectorAll('.vw.on').forEach(mute);if(!a.paused){resume=true;a.pause()}v.muted=false;w.classList.add('on');v.play().catch(()=>{})}else mute(w)}));
+/* gallery */
+const cap=id=>{const x=+id;
+  if(x===4205||x===4249)return'Performances on the festival stage. ／ Taa舞台上的展演。';
+  if(x<=4214)return'The Malubiw bamboo pole and offerings set out before the Taa. ／ Taa前立起的向竹與供品。';
+  if(x<=4224)return'Community members gather in front of the Kuba. ／ 族人在公廨前集合。';
+  if(x<=4236)return'Rites around the clay jars at the centre of the square. ／ 廣場中央陶甕旁的祭儀。';
+  if(x<=4256)return'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。';
+  return'The Kuba, the Taivoan ancestral house, and its offerings. ／ 大武壠族公廨與供品。'};
+const gItems=[...[4205,4207,4209,4210,4211,4213,4215,4216,4217,4224,4226,4229,4232,4238,4241,4244,4246,4249,4251,4257,4259,4261].map(id=>({t:'i',id,src:`img/IMG_${id}.jpg`,c:cap(id)})),
+ {t:'v',src:'media/g_offering.mp4',poster:'media/g_offering.jpg',c:'Elders make offerings at the clay jars as community members stand in rows. ／ 長老在陶甕旁獻祭，族人列隊在後。'},
+ {t:'v',src:'media/g_Unaunaw_close.mp4',poster:'media/g_Unaunaw_close.jpg',c:'Dancers in leaf and flower crowns link arms during Unaunaw. ／ 頭戴花草環的族人挽手牽戲。'}];
+const g=$('#grid');g.innerHTML=gItems.map((it,i)=>`<button data-i="${i}" aria-label="Open">${it.t==='v'?`<img loading="lazy" src="${it.poster}" alt=""><span class="pl">▶ Video 影片</span>`:`<img loading="lazy" src="${it.src}" alt="${it.c.split(' ／ ')[0]}">`}</button>`).join('');
+const lb=$('#lb'),li=$('#lbI'),lv=$('#lbV'),lc=$('#lbC');let cur=0,bgmWas=false;
+const close=()=>{lb.classList.remove('on');lv.pause();lv.removeAttribute('src');if(bgmWas){a.play().catch(()=>{});bgmWas=false}};
+const show=i=>{cur=(i+gItems.length)%gItems.length;const it=gItems[cur];lc.textContent=it.c+(it.t==='v'?' Video: ':' Photo: ')+'Amuy Wang';
+  if(it.t==='v'){li.style.display='none';lv.style.display='block';lv.src=it.src;if(!a.paused){bgmWas=true;a.pause()}lv.play().catch(()=>{})}
+  else{lv.pause();lv.style.display='none';li.style.display='block';li.src=it.src}
+  lb.classList.add('on')};
+g.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
+$('#lbX').onclick=close;$('#lbP').onclick=()=>show(cur-1);$('#lbN').onclick=()=>show(cur+1);
+lb.onclick=e=>{if(e.target===lb)close()};
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+}
+</script>
+</body>
+</html>
