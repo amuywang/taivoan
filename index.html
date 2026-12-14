@@ -62,8 +62,8 @@ sup a{text-decoration:none;font-size:.72em;padding:0 1px}
 <section id="hero">
   <div class="stick">
     <div id="track">
-      <figure><img src="img/IMG_4254.jpg" alt="Taivoan people in purple shirts and leaf crowns walk hand in hand"><figcaption>Taivoan people link hands for the Unaunaw ritual dance, Siaolin, Kaohsiung, Oct. 24, 2026. ／ 族人手牽手跳「牽戲」，高雄甲仙小林，2026年10月24日。</figcaption></figure>
-      <figure><img src="img/IMG_4235.jpg" alt="Taivoan people stand in a long line around clay jars in front of the Kuba"><figcaption>Taivoan people line the square in front of the Kuba, with clay jars at its center. ／ 族人在公廨前廣場列隊，中央擺著陶甕。</figcaption></figure>
+      <figure><img src="img/IMG_4254.jpg" alt="Taivoan people in purple shirts and leaf crowns walk hand in hand"><figcaption>Taivoan people link hands for the ritual dance, Unaunaw, Siaolin, Kaohsiung, Oct. 24, 2026. ／ 族人手牽手跳「牽戲」，高雄甲仙小林，2026年10月24日。</figcaption></figure>
+      <figure><img src="img/IMG_4235.jpg" alt="Taivoan people stand in a long line around clay jars in front of the Kuba"><figcaption>Taivoan people line the square in front of the Kuba, with rice wine in clay jars at its center. ／ 族人在公廨前廣場列隊，中央擺著陶甕。</figcaption></figure>
       <figure><img src="img/IMG_4220.jpg" alt="An elder in a robe performs a rite beside a clay jar"><figcaption>An elder performs a rite beside a clay jar at the center of the square. ／ 長老在廣場中央的陶甕旁進行祭儀。</figcaption></figure>
       <figure><img src="img/IMG_4260.jpg" alt="Offerings laid out inside the Kuba"><figcaption>Offerings for Taizu inside the Kuba, the Taivoan ancestral shrine. ／ 公廨內獻給太祖的供品。</figcaption></figure>
       <figure><img src="img/IMG_4212.jpg" alt="The Malubiw bamboo pole with offerings set out at its base"><figcaption>Offerings laid out at the foot of the Malubiw, the bamboo pole believed to be Taizu's ladder down to earth. ／ 「向竹」下擺放的供品，族人相信向竹是太祖下凡的階梯。</figcaption></figure>
@@ -210,7 +210,7 @@ h3 .zh{display:block;font:700 20px/1.4 "Noto Sans TC",sans-serif;color:var(--dim
 </main>
 <figure class="vid">
   <div class="vw"><video src="media/v_procession.mp4" poster="media/v_procession.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
-  <figcaption>Barefoot dancers move in a long line during Unaunaw, the linked-hands ritual dance. Video: Amuy Wang ／ 族人赤腳排成長列跳牽戲。影像：Amuy Wang</figcaption>
+  <figcaption>Taivoan people move barefoot in a long line during Unaunaw, the linked-hands ritual dance. Video: Amuy Wang ／ 族人赤腳排成長列跳牽戲。影像：Amuy Wang</figcaption>
 </figure>
 <main class="wrap">
   <h3 class="sec">Borders and rights<span class="zh">劃界與權益的困境</span></h3>
@@ -227,7 +227,7 @@ h3 .zh{display:block;font:700 20px/1.4 "Noto Sans TC",sans-serif;color:var(--dim
 </main>
 <figure class="vid">
   <div class="vw"><video src="media/v_qianxi.mp4" poster="media/v_qianxi.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
-  <figcaption>Dancers in flower crowns link hands during Unaunaw. Video: Amuy Wang ／ 頭戴花環的族人手牽手跳牽戲。影像：Amuy Wang</figcaption>
+  <figcaption>Taivoan people in flower crowns link hands during Unaunaw. Video: Amuy Wang ／ 頭戴花環的族人手牽手跳牽戲。影像：Amuy Wang</figcaption>
 </figure>
 <main class="wrap">
   <div class="row kick"><p>"For us, this is not as simple as a note in the household register. It means the identity we have always held is finally, concretely recognized," Bukin said.</p>
@@ -316,16 +316,23 @@ document.querySelectorAll('.vid video').forEach(v=>vio.observe(v));
 document.querySelectorAll('.vw').forEach(w=>w.addEventListener('click',()=>{const v=w.querySelector('video');
   if(v.muted){document.querySelectorAll('.vw.on').forEach(mute);if(!a.paused){resume=true;a.pause()}v.muted=false;w.classList.add('on');v.play().catch(()=>{})}else mute(w)}));
 /* gallery */
-const cap=id=>{const x=+id;
-  if(x===4205||x===4249)return'Performances on the festival stage. ／ Taa舞台上的展演。';
-  if(x<=4214)return'The Malubiw bamboo pole and offerings set out before the Taa. ／ Taa前立起的向竹與供品。';
-  if(x<=4224)return'Community members gather in front of the Kuba. ／ 族人在公廨前集合。';
-  if(x<=4236)return'Rites around the clay jars at the center of the square. ／ 廣場中央陶甕旁的祭儀。';
-  if(x<=4256)return'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。';
-  return'The Kuba, the Taivoan ancestral house, and its offerings. ／ 大武壠族公廨與供品。'};
-const gItems=[...[4205,4207,4209,4210,4211,4213,4215,4216,4217,4224,4226,4229,4232,4238,4241,4244,4246,4249,4251,4257,4259,4261].map(id=>({t:'i',id,src:`img/IMG_${id}.jpg`,c:cap(id)})),
- {t:'v',src:'media/g_offering.mp4',poster:'media/g_offering.jpg',c:'Elders make offerings at the clay jars as community members stand in rows. ／ 長老在陶甕旁獻祭，族人列隊在後。'},
- {t:'v',src:'media/g_qianxi_close.mp4',poster:'media/g_qianxi_close.jpg',c:'Dancers in leaf and flower crowns link arms during Unaunaw. ／ 頭戴花草環的族人挽手牽戲。'}];
+const gItems=[{t:'i',id:4207,src:'img/IMG_4207.jpg',c:'The Malubiw bamboo pole and offerings set out before the Taa. ／ Taa前立起的向竹與供品。'},
+ {t:'i',id:4209,src:'img/IMG_4209.jpg',c:'The Malubiw bamboo pole and offerings set out before the Taa. ／ Taa前立起的向竹與供品。'},
+ {t:'i',id:4210,src:'img/IMG_4210.jpg',c:'Elders sit in front of the Kuba, waiting for the ritual to begin. ／ 耆老坐在公廨前等待祭儀的開始。'},
+ {t:'i',id:4211,src:'img/IMG_4211.jpg',c:'The Malubiw bamboo pole and offerings set out before the Taa. ／ Taa前立起的向竹與供品。'},
+ {t:'i',id:4215,src:'img/IMG_4215.jpg',c:'Community members gather in front of the Kuba. ／ 族人在公廨前集合。'},
+ {t:'i',id:4224,src:'img/IMG_4224.jpg',c:'Taivoan people wait in front of the Kuba to enter it. ／ 族人在公廨前等待進入公廨。'},
+ {t:'i',id:4226,src:'img/IMG_4226.jpg',c:'An elder serves as the officiant at the center of the square. ／ 耆老在廣場中央擔任主祀者。'},
+ {t:'i',id:4229,src:'img/IMG_4229.jpg',c:'Taivoan people slowly walk out of the Kuba and circle the ritual square. ／ 族人慢慢步出公廨，圍繞祭祀廣場。'},
+ {t:'i',id:4232,src:'img/IMG_4232.jpg',c:'Taivoan people slowly walk out of the Kuba and circle the ritual square. ／ 族人慢慢步出公廨，圍繞祭祀廣場。'},
+ {t:'i',id:4238,src:'img/IMG_4238.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
+ {t:'i',id:4241,src:'img/IMG_4241.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
+ {t:'i',id:4244,src:'img/IMG_4244.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
+ {t:'i',id:4246,src:'img/IMG_4246.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
+ {t:'i',id:4249,src:'img/IMG_4249.jpg',c:'Children try out Unaunaw on the side. ／ 小朋友在一旁嘗試牽戲。'},
+ {t:'i',id:4251,src:'img/IMG_4251.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
+ {t:'i',id:4259,src:'img/IMG_4259.jpg',c:'The Kuba, the Taivoan ancestral house, and its offerings. ／ 大武壠族公廨與供品。'},
+ {t:'i',id:4261,src:'img/IMG_4261.jpg',c:'The Siaolin Kuba, which Taivoan people repair the day before the Taa. ／ 小林公廨。族人會在祭典前一天重新整修。'}];
 const g=$('#grid');g.innerHTML=gItems.map((it,i)=>`<button data-i="${i}" aria-label="Open">${it.t==='v'?`<img loading="lazy" src="${it.poster}" alt=""><span class="pl">▶ Video 影片</span>`:`<img loading="lazy" src="${it.src}" alt="${it.c.split(' ／ ')[0]}">`}</button>`).join('');
 const lb=$('#lb'),li=$('#lbI'),lv=$('#lbV'),lc=$('#lbC');let cur=0,bgmWas=false;
 const close=()=>{lb.classList.remove('on');lv.pause();lv.removeAttribute('src');if(bgmWas){a.play().catch(()=>{});bgmWas=false}};
