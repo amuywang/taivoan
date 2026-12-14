@@ -34,7 +34,7 @@ sup a{text-decoration:none;font-size:.72em;padding:0 1px}
 <div id="gate">
   <div>
     <h2>大武壠 Taivoan</h2>
-    <p>This story has sound: a Taa song recorded at Siaolin.<br>本篇有聲音：小林Taa現場錄下的祭歌。</p>
+    <p>This story has sound: a Taa song recorded at Siaolin.<br>本篇有聲音：小林夜祭現場錄下的祭歌。</p>
     <button class="gbtn main" id="gOn">Enter with sound 開啟聲音</button>
     <button class="gbtn" id="gOff">Enter muted 靜音進入</button>
   </div>
@@ -128,7 +128,7 @@ h3 .zh{display:block;font:700 20px/1.4 "Noto Sans TC",sans-serif;color:var(--dim
 </main>
 <figure class="vid">
   <div class="vw"><video src="media/v_elder.mp4" poster="media/v_elder.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
-  <figcaption>An elder leads a rite at the Siaolin Taa, Oct. 24, 2026. Video: Amuy Wang ／ 小林Taa中由長老主持祭儀，2026年10月24日。影像：Amuy Wang</figcaption>
+  <figcaption>An elder leads a rite at the Siaolin Taa, Oct. 24, 2026. Video: Amuy Wang ／ 小林夜祭中由長老主持祭儀，2026年10月24日。影像：Amuy Wang</figcaption>
 </figure>
 <main class="wrap">
   <h3 class="sec">A broken identity<span class="zh">百年身分的斷裂</span></h3>
@@ -199,14 +199,14 @@ h3 .zh{display:block;font:700 20px/1.4 "Noto Sans TC",sans-serif;color:var(--dim
 </main>
 <figure class="vid">
   <div class="vw"><video src="media/v_kuba.mp4" poster="media/v_kuba.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
-  <figcaption>Taivoan people and visitors gather on the square in front of the Kuba during the Taa. Video: Amuy Wang ／ Taa期間，族人與民眾聚集在公廨前廣場。影像：Amuy Wang</figcaption>
+  <figcaption>Taivoan people and visitors gather on the square in front of the Kuba before the Taa begins. Video: Amuy Wang ／ 夜祭開始前，族人與民眾聚集在公廨前廣場。影像：Amuy Wang</figcaption>
 </figure>
 <main class="wrap">
   <h3 class="sec">A ritual under strain<span class="zh">祭典背後的危機</span></h3>
   <div class="row"><p>Cultural survival is central to recognition, and even though the Taa was revived decades ago, the pressure to pass it on persists. Ms. Pan, a Taivoan who took part in this year's Taa, said only one elder at Sunshine Siaolin is still able to lead the rituals, and few people speak the Taivoan language fluently.</p>
   <p class="zh">文化存續是民族認定的核心條件，但對大武壠族人而言，即便夜祭已經復辦多年，傳承的壓力始終存在。當天參與夜祭的族人潘小姐便分享，目前在日光小林，能主持祭典的長老僅剩一位，能流利說族語的人也不多。</p></div>
   <div class="row"><p>Still, as more young people reclaim their Taivoan identity, the community works on preserving its language and culture – publishing a Taivoan language textbook, <i>Pura ki Rara ki Taivoan ki Sió-nâ</i>, replanting traditional plants and promoting traditional embroidery. More young people are also helping prepare the annual Taa. Kaohsiung's city government listed the Siaolin Taivoan Taa as an important intangible cultural heritage in 2012 to help safeguard it.<sup><a href="#fn10">10</a></sup></p>
-  <p class="zh">即使如此，隨著越來越多年輕人重拾對大武壠的身分認同，加上族人持續以各種方式保存語言和文化，包括出版族語教材《Pura ki Rara ki Taivoan ki Sió-nâ｜小林部落大武壠語教材（一）》、重新栽種傳統民族植物、推廣傳統刺繡工藝等。此外，每年由族人自行籌辦的Taa也有越來越多年輕族人加入事前準備。而高雄市政府早在2012年將「小林大武壠夜祭」登錄為重要無形文化資產，確保文化的保存與傳承。<sup><a href="#fn10">10</a></sup></p></div>
+  <p class="zh">即使如此，隨著越來越多年輕人重拾對大武壠的身分認同，加上族人持續以各種方式保存語言和文化，包括出版族語教材《Pura ki Rara ki Taivoan ki Sió-nâ｜小林部落大武壠語教材（一）》、重新栽種傳統民族植物、推廣傳統刺繡工藝等。此外，每年由族人自行籌辦的夜祭也有越來越多年輕族人加入事前準備。而高雄市政府早在2012年將「小林大武壠夜祭」登錄為重要無形文化資產，確保文化的保存與傳承。<sup><a href="#fn10">10</a></sup></p></div>
 </main>
 <figure class="vid">
   <div class="vw"><video src="media/v_procession.mp4" poster="media/v_procession.jpg" muted loop playsinline preload="metadata"></video><span class="sb">Tap for sound 點擊開啟聲音</span></div>
@@ -316,23 +316,23 @@ document.querySelectorAll('.vid video').forEach(v=>vio.observe(v));
 document.querySelectorAll('.vw').forEach(w=>w.addEventListener('click',()=>{const v=w.querySelector('video');
   if(v.muted){document.querySelectorAll('.vw.on').forEach(mute);if(!a.paused){resume=true;a.pause()}v.muted=false;w.classList.add('on');v.play().catch(()=>{})}else mute(w)}));
 /* gallery */
-const gItems=[{t:'i',id:4207,src:'img/IMG_4207.jpg',c:'The Malubiw bamboo pole and offerings set out before the Taa. ／ Taa前立起的向竹與供品。'},
- {t:'i',id:4209,src:'img/IMG_4209.jpg',c:'The Malubiw bamboo pole and offerings set out before the Taa. ／ Taa前立起的向竹與供品。'},
- {t:'i',id:4210,src:'img/IMG_4210.jpg',c:'Elders sit in front of the Kuba, waiting for the ritual to begin. ／ 耆老坐在公廨前等待祭儀的開始。'},
- {t:'i',id:4211,src:'img/IMG_4211.jpg',c:'The Malubiw bamboo pole and offerings set out before the Taa. ／ Taa前立起的向竹與供品。'},
- {t:'i',id:4215,src:'img/IMG_4215.jpg',c:'Community members gather in front of the Kuba. ／ 族人在公廨前集合。'},
- {t:'i',id:4224,src:'img/IMG_4224.jpg',c:'Taivoan people wait in front of the Kuba to enter it. ／ 族人在公廨前等待進入公廨。'},
- {t:'i',id:4226,src:'img/IMG_4226.jpg',c:'An elder serves as the officiant at the center of the square. ／ 耆老在廣場中央擔任主祀者。'},
+const gItems=[{t:'i',id:4232,src:'img/IMG_4232.jpg',c:'Taivoan people slowly walk out of the Kuba and circle the ritual square. ／ 族人慢慢步出公廨，圍繞祭祀廣場。'},
+ {t:'i',id:4207,src:'img/IMG_4207.jpg',c:'The Malubiw bamboo pole and offerings set out before the Taa. ／ 夜祭前立起的向竹與供品。'},
  {t:'i',id:4229,src:'img/IMG_4229.jpg',c:'Taivoan people slowly walk out of the Kuba and circle the ritual square. ／ 族人慢慢步出公廨，圍繞祭祀廣場。'},
- {t:'i',id:4232,src:'img/IMG_4232.jpg',c:'Taivoan people slowly walk out of the Kuba and circle the ritual square. ／ 族人慢慢步出公廨，圍繞祭祀廣場。'},
- {t:'i',id:4238,src:'img/IMG_4238.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
- {t:'i',id:4241,src:'img/IMG_4241.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
  {t:'i',id:4244,src:'img/IMG_4244.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
+ {t:'i',id:4209,src:'img/IMG_4209.jpg',c:'The Malubiw bamboo pole and offerings set out before the Taa. ／ 夜祭前立起的向竹與供品。'},
+ {t:'i',id:4241,src:'img/IMG_4241.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
+ {t:'i',id:4215,src:'img/IMG_4215.jpg',c:'Community members gather in front of the Kuba. ／ 族人在公廨前集合。'},
  {t:'i',id:4246,src:'img/IMG_4246.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
+ {t:'i',id:4261,src:'img/IMG_4261.jpg',c:'The Siaolin Kuba, which Taivoan people repair the day before the Taa. ／ 小林公廨。族人會在祭典前一天重新整修。'},
+ {t:'i',id:4238,src:'img/IMG_4238.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
+ {t:'i',id:4224,src:'img/IMG_4224.jpg',c:'Taivoan people wait in front of the Kuba to enter it. ／ 族人在公廨前等待進入公廨。'},
  {t:'i',id:4249,src:'img/IMG_4249.jpg',c:'Children try out Unaunaw on the side. ／ 小朋友在一旁嘗試牽戲。'},
- {t:'i',id:4251,src:'img/IMG_4251.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'},
+ {t:'i',id:4210,src:'img/IMG_4210.jpg',c:'Elders sit in front of the Kuba, waiting for the ritual to begin. ／ 耆老坐在公廨前等待祭儀開始。'},
  {t:'i',id:4259,src:'img/IMG_4259.jpg',c:'The Kuba, the Taivoan ancestral house, and its offerings. ／ 大武壠族公廨與供品。'},
- {t:'i',id:4261,src:'img/IMG_4261.jpg',c:'The Siaolin Kuba, which Taivoan people repair the day before the Taa. ／ 小林公廨。族人會在祭典前一天重新整修。'}];
+ {t:'i',id:4226,src:'img/IMG_4226.jpg',c:'An elder serves as the officiant at the center of the square. ／ 耆老在廣場中央擔任主祀者。'},
+ {t:'i',id:4211,src:'img/IMG_4211.jpg',c:'The Malubiw bamboo pole and offerings set out before the Taa. ／ 夜祭前立起的向竹與供品。'},
+ {t:'i',id:4251,src:'img/IMG_4251.jpg',c:'Unaunaw, the linked-hands dance of the Taa. ／ 族人牽手跳牽戲。'}];
 const g=$('#grid');g.innerHTML=gItems.map((it,i)=>`<button data-i="${i}" aria-label="Open">${it.t==='v'?`<img loading="lazy" src="${it.poster}" alt=""><span class="pl">▶ Video 影片</span>`:`<img loading="lazy" src="${it.src}" alt="${it.c.split(' ／ ')[0]}">`}</button>`).join('');
 const lb=$('#lb'),li=$('#lbI'),lv=$('#lbV'),lc=$('#lbC');let cur=0,bgmWas=false;
 const close=()=>{lb.classList.remove('on');lv.pause();lv.removeAttribute('src');if(bgmWas){a.play().catch(()=>{});bgmWas=false}};
